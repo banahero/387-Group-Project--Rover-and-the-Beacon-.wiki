@@ -4,38 +4,19 @@
 
 Arduino/Genuino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller. The cost of this board is $24 and you can find out more about it on this website. https://www.arduino.cc/en/main/arduinoBoardUno. As a group we used a total of three Arduino Uno's for all of our hardware connection. Two Uno are taken up by the Rover to be able to self drive, receive information from the transceiver and also calculate the longitudinal and latitudinal coordinates giving by the transceiver to find a path to the beacon via GPS. The third Arduino has another transceiver and sound sensor attached to it to send coordinates and commands to the Rover. 
 
+# HC-SRO4 Ultrasonic Ranging Sensor
 
-# Bluefruit LE UART Friend
-
-## Description: 
-
-Created by: Adafruit
-
-Cost: $17.50
-
+Cost: $2.99
+Created by: Banana Robotics
 Operates at 5V
-
-6 pins
-
-VIN: for power supply. Connected to 5V pin on the Arduino Board
-
+Range from 3 cm - 4m
+Accurate within 3mm
+4 Pins
+VCC - for power supply. Connected to 5V pin on the Arduino Board
 GND: The common GND pin for power and logic. Connected to GND pin on the Arduino Board
+Echo- The signal that receives the returned radio wave from the sensor after it is deflected from an object. Connected to Pin 3 on the Arduino board
+The signal that sends out the radio wave from the sensor. Connected to Pin 2 on the Arduino board This chip is used in the project to detect objects for object collision. It operates when the vehicle is in self driving mode, after the user has pressed button 3 in the controller mode of the app. If an object is detected within 10 cm in front of the rover, it tells the rover-shield to stop. The chip works by sending a radio wave from one of the sensors on front of it, and then other sensor waits for the radio wave to be deflected. A calculation is then done to determine the distance of the objects in cm. I used and modified some code from a library to use the sensor in my project. The rovers will have to avoid obstacles along their path, so the rover will have an ultrasonic sensor that will allow it to avoid obstacles in front of it while it is travelling to the beacon’s location.  We would like to be able to create an algorithm to use with the Ultrasonic sensor, to determine whether it turns left or right around an object.  The factors used to calculate this decision would be the Rover’s history of movements, and how many times in keeps running into objects, in case it runs into a corner, or ends up back tracking away from the beacon.  This will make the rover be able to efficiently find the beacon quicker. 
 
-TXO: This is the UART Transmit pin out of the breakout. Connected to Pin 11 on the Arduino Board.
-
-RXI: This is the UART Receive pint into the breakout. Connected to Pin 10 on the Arduino Board.
-
-CTS: Clear to Send hardware flow control pin into the breakout. Connected to Pin 12 on the Arduino Board. This pin is used to send data back to the microcontroller over the TXO pin
-
-RTS: Read to Send flow control pin out of the module. Connected to Pin 4 on the Arduino Board.
-
-MOD: Mode selection. The Bluefruit has two modes Command and Data. Connected to Pin 13 on the Arduino Board. This project only has the chip in command mode
-
-DFU: This is for the firmware update of the chip. This project does not use this pin
-
-IOS and Andriod apps to use with it This chip is used in the project to get the users input for the controls. The Adafruit IOS app is used to get the users input. I used code from the controller library in my module. This helped to easily interface the bluetooth chip to the Arduino. For this used the Blue fruit so the rover and beacon will also use a bluetooth connection, so the rover can find the precise location of the beacon in close proximity. This will take out the error the GPS can give in close proximity.  We also like to incorporate a way for the bluetooth chip to send data to a screen once it reaches the beacon.  The data that could be sent could be how far the rover traveled, how long it took it to travel, its average trip speed, and also how many objects it detected on its trip
-
-HC-SR04 Ultrasonic Ranging Sensor
 Mobile Rovershield
 Rover kit that includes 2 DC Motors, Chassis, Tracks, Gearbox, Frame
 3.7 V Lipo Battery, to power the rover
