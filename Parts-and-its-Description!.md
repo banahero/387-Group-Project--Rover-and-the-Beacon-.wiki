@@ -1,4 +1,4 @@
-# Arduino Uno:
+# Arduino Uno
 
 ## Description: 
 
@@ -7,7 +7,7 @@ Arduino/Genuino Uno is a microcontroller board based on the ATmega328P (datashee
 
 # Bluefruit LE UART Friend
 
-
+## Description: 
 
 Created by: Adafruit
 
@@ -33,7 +33,8 @@ MOD: Mode selection. The Bluefruit has two modes Command and Data. Connected to 
 
 DFU: This is for the firmware update of the chip. This project does not use this pin
 
-IOS and Andriod apps to use with it This chip is used in the project to get the users input for the controls. The Adafruit IOS app is used to get the users input. I used code from the controller library in my module. This helped to easily interface the bluetooth chip to the Arduino. The code borrowed sets up the chip with the Arduino, and allows devices to detect it and connect with it. Once connected, I use the portion of the controller code that waits for the packets to be sent from the application via the Controller mode in the app. This allows the rover to be driving, speeds to be changed, and set it into self driving mode I also borrowed some code from the bleuart_cmdmode library. With this, I was able to send messages to the device connected to the bluetooth chip when the device was using the UART mode of the application. This gives the user feedback on why the vehicle stopped. Notifying them they avoided a collision, and what the controls are to continue operating it.
+IOS and Andriod apps to use with it This chip is used in the project to get the users input for the controls. The Adafruit IOS app is used to get the users input. I used code from the controller library in my module. This helped to easily interface the bluetooth chip to the Arduino. For this used the Blue fruit so the rover and beacon will also use a bluetooth connection, so the rover can find the precise location of the beacon in close proximity. This will take out the error the GPS can give in close proximity.  We also like to incorporate a way for the bluetooth chip to send data to a screen once it reaches the beacon.  The data that could be sent could be how far the rover traveled, how long it took it to travel, its average trip speed, and also how many objects it detected on its trip
+
 HC-SR04 Ultrasonic Ranging Sensor
 Mobile Rovershield
 Rover kit that includes 2 DC Motors, Chassis, Tracks, Gearbox, Frame
