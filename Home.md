@@ -4,7 +4,7 @@ Group Members:
 
 Gabriel Skidmore - _Transceiver_
 
-Collin Gardner - _Bluetooth and Ultrasonic Sensor_
+Collin Gardner - _Rover and Ultrasonic Sensor_
 
 Richmond Banahene - _Sound Detection_
 
