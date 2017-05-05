@@ -1,0 +1,29 @@
+# Bluefruit LE UART Friend
+
+## Description: 
+
+Created by: Adafruit
+
+Cost: $17.50
+
+Operates at 5V
+
+6 pins
+
+VIN: for power supply. Connected to 5V pin on the Arduino Board
+
+GND: The common GND pin for power and logic. Connected to GND pin on the Arduino Board
+
+TXO: This is the UART Transmit pin out of the breakout. Connected to Pin 11 on the Arduino Board.
+
+RXI: This is the UART Receive pint into the breakout. Connected to Pin 10 on the Arduino Board.
+
+CTS: Clear to Send hardware flow control pin into the breakout. Connected to Pin 12 on the Arduino Board. This pin is used to send data back to the microcontroller over the TXO pin
+
+RTS: Read to Send flow control pin out of the module. Connected to Pin 4 on the Arduino Board.
+
+MOD: Mode selection. The Bluefruit has two modes Command and Data. Connected to Pin 13 on the Arduino Board. This project only has the chip in command mode
+
+DFU: This is for the firmware update of the chip. This project does not use this pin
+
+IOS and Andriod apps to use with it This chip is used in the project to get the users input for the controls. The Adafruit IOS app is used to get the users input. I used code from the controller library in my module. This helped to easily interface the bluetooth chip to the Arduino. For this used the Blue fruit so the rover and beacon will also use a bluetooth connection, so the rover can find the precise location of the beacon in close proximity. This will take out the error the GPS can give in close proximity.  We also like to incorporate a way for the bluetooth chip to send data to a screen once it reaches the beacon.  The data that could be sent could be how far the rover traveled, how long it took it to travel, its average trip speed, and also how many objects it detected on its trip
