@@ -38,5 +38,7 @@ The Rover Shield is used with a Rover kit.  It allows the Arduino to be powered 
 
 ## **Sparkfun Sound Sensor**
 ![](https://www.sparkfun.com/products/12642)
+Audio / Sound Sensor for Arduino this a board, that works great to detect sounds with an Arduino or other Microcontroller. It's a simple and effective way to detect a loud percussive sound like a clap or a knock. You can also change the sensitivity of the with flat head screw driver changing how loud you the volume to be.
+An onboard LM393 comparator IC compares the signal from the microphone with an adjustable reference voltage. Whenever the microphone's voltage exceeds the reference voltage, the comparator's output goes high. The reference voltage is set by adjusting the 100K trimmer pot. Only 3 wires are necessary for operation, Ground, Voltage + (5VDC) and a Digital Pin. It also includes an Analog Output pin that provides access to the microphone's output voltage, but this is not needed for most applications. All pins are standard 0.1" spaced and work great with our BLS 0.1" / 2.54mm series connectors. For the project we used this sensor for voice recognition, we tried the Easy Vr module but we had difficulty debugging and loading the module in our project.
 
 
