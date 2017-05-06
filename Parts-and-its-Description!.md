@@ -30,10 +30,10 @@ The signal that sends out the radio wave from the sensor. Connected to Pin 2 on 
 * Pin 9 - IR Receiver Pin.  This is not used in this project. 
 The Rover Shield is used with a Rover kit.  It allows the Arduino to be powered using a 3.7 LiPo battery, and also an onboard charger for that battery. It charges via micro USB. The shield allows for control of two small, low voltage gear motors. These motors give full control over speed and direction.  These power the twin motor gear box, which in turn powers the rubber tracks.  The Arduino is housed in a the rover's frame.  DFRobot shop provided a very basic library for the rover to drive forward at full speed.  Using this libary, I created driving methods for the rover to drive forward, reverse, turn left, turn right, and stop.  I also was able to give the rover 2 operating speeds. 
 
+## **EM-506 GPS Receiver**
+![](https://github.com/banahero/387-Group-Project--Rover-and-the-Beacon-/blob/master/Pictures/gps.jpg)
 
-Rover kit that includes 2 DC Motors, Chassis, Tracks, Gearbox, Frame
-3.7 V Lipo Battery, to power the rover
-EM-506 GPS Receiver
-RF24 Transceiver
+## **RF24 Transceiver**
+![](https://raw.githubusercontent.com/banahero/387-Group-Project--Rover-and-the-Beacon-/f3260ab2ad5dd299c46238afd9a50410674a0aff/Pictures/NRF24.jpg)
 Sparkfun Sound Sensor
 2 Piezoelectric speakers
