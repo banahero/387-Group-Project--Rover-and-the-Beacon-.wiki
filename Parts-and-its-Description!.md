@@ -35,5 +35,8 @@ The Rover Shield is used with a Rover kit.  It allows the Arduino to be powered 
 
 ## **RF24 Transceiver**
 ![](https://raw.githubusercontent.com/banahero/387-Group-Project--Rover-and-the-Beacon-/f3260ab2ad5dd299c46238afd9a50410674a0aff/Pictures/NRF24.jpg)
-Sparkfun Sound Sensor
-2 Piezoelectric speakers
+
+## **Sparkfun Sound Sensor**
+![](https://www.sparkfun.com/products/12642)
+
+
