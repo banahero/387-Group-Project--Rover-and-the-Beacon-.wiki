@@ -10,7 +10,7 @@ Then for receiving the data from the other Arduino, the receiveEvent function is
 
 
 # Transmitting the GPS coordinates
-
+When the GPS signal is found, the RF24 transceivers transmits the two numbers as a double array. While the data is being transmitted, the data is checked to see if it successfully transmitted to the rover. If the data was successfully transmitted, the bool ok is set to true but if the data is not transmitted successfully, the value is set to false. 
 
 
 
