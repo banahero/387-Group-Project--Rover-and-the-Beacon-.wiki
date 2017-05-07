@@ -32,6 +32,11 @@ The Rover Shield is used with a Rover kit.  It allows the Arduino to be powered 
 
 ## **EM-506 GPS Receiver**
 ![](https://github.com/banahero/387-Group-Project--Rover-and-the-Beacon-/blob/master/Pictures/gps.jpg)
+* Created by: USGlobalSat:
+* Cost: $39.99
+* SiRF Star IV GPS Chipset
+* Sensitivity: 163 dBm
+* Voltage: 4.5 to 6 Vdc (typically 5 V)
 
 ## **RF24 Transceiver**
 ![](https://raw.githubusercontent.com/banahero/387-Group-Project--Rover-and-the-Beacon-/f3260ab2ad5dd299c46238afd9a50410674a0aff/Pictures/NRF24.jpg)
