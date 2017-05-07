@@ -17,7 +17,7 @@ Main Idea: We are using a Rover that utilizes GPS, Bluetooth, Radar, Sound detec
 
 Detailed Description
 
-With this project, we applied  GPS, Radio Wave Transmission, Self Driving with Ultrasonic sensor, and sound detection to a rover.  We had a beacon that transmitted a set of GPS Coordinates through a nRF24 Transceiver to our rover.  The beacon had its own RM 506 GPS module to acquire those coordinates
+With this project, we applied  GPS, Radio Wave Transmission, Self Driving with Ultrasonic sensor, and sound detection to a rover.  We had a beacon that transmitted a set of GPS Coordinates through a nRF24 Transceiver to our rover.  The beacon had its own RM 506 GPS module to acquire those coordinates.  Once the rover received the coordinates, the rover used its own RM 506 GPS module to determine its own coordinates.  The rover then determined which direction it needed to go to find the beacon.  While traveling, the rover has 3 ultrasonic sensors on it that have it implement a self driving algorithm.  This requires one sensor on the front, and 2 sensors on each of its sides.  If an object is detected, it uses the side sensors to determine which path it should take around the object. 
 
 
                                                
