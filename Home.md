@@ -8,7 +8,7 @@ Collin Gardner - _Rover and Ultrasonic Sensor_
 
 Richmond Banahene - _Sound Detection_
 
-Michael Wong - _GPS_
+Mike Wong - _GPS_
 
 
 # Main Idea / Proposal
