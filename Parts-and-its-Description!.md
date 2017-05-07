@@ -39,10 +39,12 @@ The Rover Shield is used with a Rover kit.  It allows the Arduino to be powered 
 * Created: Nordic Semiconductor
 * Range - 100 meters unobstructed
 * 8 pins
-\n Needs to be connected to 3.3 Volts NOT 5 Volts. 5 Volts will fry it. The nRF24L01 is used along with others in order to transmit and receive data to one another.
+
+Needs to be connected to 3.3 Volts NOT 5 Volts. 5 Volts will fry it. The nRF24L01 is used along with others in order to transmit and receive data to one another. Since these are transceivers, they can transmit or receive but they cannot do both at the same time.
 
 ![](http://homeautomationforgeeks.com/images/rf24layout.jpg)
-The way the pins are connected to the board are 
+
+The way the pins are connected to the Arduino board are: 
 * VCC is connected to 3.3 Volts
 * GND is connected to ground
 * CE is connected to pin 9
