@@ -37,6 +37,8 @@ The Rover Shield is used with a Rover kit.  It allows the Arduino to be powered 
 * SiRF Star IV GPS Chipset
 * Sensitivity: 163 dBm
 * Voltage: 4.5 to 6 Vdc (typically 5 V)
+* Rx/Tx on pins 2/3 of the rover Arduino and 7/8 of the Beacon
+This GPS module has a precision of 2.5 horizontal meters. It's time-to-first-fix is less than 35 seconds from a cold start and less than 1 second for a hot start. 
 
 ## **RF24 Transceiver**
 ![](https://raw.githubusercontent.com/banahero/387-Group-Project--Rover-and-the-Beacon-/f3260ab2ad5dd299c46238afd9a50410674a0aff/Pictures/NRF24.jpg)
