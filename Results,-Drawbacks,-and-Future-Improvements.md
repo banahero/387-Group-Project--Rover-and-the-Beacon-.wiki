@@ -1,1 +1,2 @@
-k
+# Drawbacks
+There was a problem with the DC motors in that one would move faster than the other one causing the rover to drift to the left instead of going straight. Another problem with the rover is that the speed was based on the charge of the battery. When the battery was fully charged, the rover moved faster or slower if the battery was almost dead.
