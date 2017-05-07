@@ -1,4 +1,4 @@
-# Welcome to the 387 Group-Project Rover and the Beacon. With a touch of voice recognition.
+# Welcome to the 387 Group-Project Rover and the Beacon. 
 ![](https://github.com/banahero/387-Group-Project--Rover-and-the-Beacon-/blob/master/Pictures/Pictures/Rover1.jpg)
 Group Members:
 
