@@ -13,7 +13,7 @@ Michael Wong - _GPS_
 
 # Main Idea / Proposal
 
-Main Idea: We are using a Rover that utilizes GPS, Bluetooth, Radar, Sound detection and ultrasonic sensors to locate and travel to a beacon. There will be a rover that communicates with a beacon wirelessly to find each it’s  location and travel to the beacon. While the rover is traveling, it will be avoiding obstacles that are in there path. 
+Main Idea: We are using a Rover that utilizes GPS, Radio Transmission, and ultrasonic sensors to locate and travel to a beacon. There will be a rover that communicates with a beacon wirelessly to find each it’s  location and travel to the beacon. While the rover is traveling, it will be avoiding obstacles that are in there path. 
 
 ## Detailed Description
 
