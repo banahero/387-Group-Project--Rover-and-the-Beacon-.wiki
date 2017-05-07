@@ -6,7 +6,7 @@ Another Arduino Uno was used to take and power the measurements from the 3 Ultra
 
 Then for receiving the data from the other Arduino, the receiveEvent function is used in the SelfDrivingGPS.ino program.  A while loop used to read from the wire first.  This has to happen because a string is sent through the wire first, and a string is multiple bytes.  This is why the wire reads till 1 less than the last byte of the piece of data received.  It reads in the chars that are sent through the wire, and concats them to a string value called str.  Then the distance read is stored in integer x.  Then depending on if the string is R, L or F, standing for right, left, and front respectively.   The global value passback is set to "DontTurnLeft", "DontTurnRight" or "FrontDistance".  This is then used in the selfdriving algorithm to determine what the rover does. 
 # GPS Calcuations    
- 
+The way coordinates work on Earth is fairly simple and conveniently laid out. Coordinates between 0 and 90 degrees North of the equator are latitudes 0 through 90. Latitudes South of the equator are negative 0 through 90. Longitudes are between 0 and 180; positive East of the Prime Meridian and negative East of it. The way these coordinates work is convenient because taking the difference between two points' latitude and longitude will always tell whether one is North or South and East of West of the other. We took advantage of this in our code. In the part where the rover navigates to the beacon. First, we have the rover determine if it is North of South of the beacon by having it calculate the beacon latitude minus the rover latitude. If this value is positive, the beacon is North of the 
 
 
 # Transmitting the GPS coordinates
