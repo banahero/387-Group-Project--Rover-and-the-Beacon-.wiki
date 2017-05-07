@@ -35,7 +35,17 @@ The Rover Shield is used with a Rover kit.  It allows the Arduino to be powered 
 
 ## **RF24 Transceiver**
 ![](https://raw.githubusercontent.com/banahero/387-Group-Project--Rover-and-the-Beacon-/f3260ab2ad5dd299c46238afd9a50410674a0aff/Pictures/NRF24.jpg)
+Cost- $0.99 
+Needs to be connected to 3.3 Volts. 5 Volts will destroy it.
 ![](http://homeautomationforgeeks.com/images/rf24layout.jpg)
+The way the pins are connected to the board are 
+VCC is connected to 3.3 Volts
+GND is connected to ground
+CE is connected to pin 9
+CS is connected to pin 10
+MOSI is connected to pin 11
+SCK is connected to pin 13
+MISO is connected to pin 12
 
 ## **Sparkfun Sound Sensor**
 ![](https://www.sparkfun.com/products/12642)
