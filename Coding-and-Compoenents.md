@@ -15,6 +15,10 @@ When the GPS signal is found, the RF24 transceivers transmits the two numbers as
 
 On the receiving side the first thing that happens is that there is a delay so the  receiver can give the transmitter enough time to set up and transmit. After the delay, the receiver checks to see if a transmission is available. If one is ready then, the receiver reads it into a double. That double is then used by the rover to know the GPS location of the beacon
 
+# Sound Recognition. 
+
+For this project we wanted to control the rover with our voices. So we used the Spark-fun sound sensor module to   calculate the input that microphone is putting into the sound sensor. Then with that information we calculated the frequencies in hz. The idle frequency state is 1hz so we set that for Go. Then if the frequency is less than 1000hz the rover should go faster. Over a 1000hz will make the Rover slow down. These three states are sent to Transceiver and the Transceiver will relay the message to the Rover. 
+
 
 
 
