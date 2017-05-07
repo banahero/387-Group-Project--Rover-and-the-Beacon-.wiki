@@ -23,4 +23,4 @@ With this project, we applied  GPS, Radio Wave Transmission, Self Driving with U
 ![](https://github.com/banahero/387-Group-Project--Rover-and-the-Beacon-/blob/master/Pictures/Pictures/Rover2.jpg)
 
 ## Beacon
-       ![](https://github.com/banahero/387-Group-Project--Rover-and-the-Beacon-/blob/master/Pictures/Pictures/rover3.jpg)
+![](https://github.com/banahero/387-Group-Project--Rover-and-the-Beacon-/blob/master/Pictures/Pictures/rover3.jpg)
